@@ -1,0 +1,6 @@
+# Runtime dependencies: none.
+# model-airlock, hf-verify, and comfy-workflow-tidy are vendored under vendor/.
+# See vendor/VENDOR.md for the pinned commits and licence notices.
+# Do not add a version-control URL. model-airlock reports that kind of
+# requirement as a risk signal, and this extension stays installable from the
+# files in the repository.
